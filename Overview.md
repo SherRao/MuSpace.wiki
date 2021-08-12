@@ -1,8 +1,9 @@
-<h1>Overview</h1>	
+<h1>Overview</h1>
+<div>	
 <h3 align="left">1.1 Purpose   
-<span style="text-align:right">
-        3
-</span></h3>	
+</h3>	
+<p>3</p>
+</div>
 <h3>2. Definitions</h3>	<p>3</p>
 <h3>3. Getting started / Registration</h3>	<p>3</p>
 <h3>Login</h3>	<p>4</p>

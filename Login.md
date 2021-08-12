@@ -1,6 +1,6 @@
 <h1>Login</h1>
 
-<p>MuSpace allows a new user to log in by simply signing in to their Google account to create a seamless login experience. If a user does not have a pre-existing Google account, they may create a MuSpace account by using any ordinary email address and password. See the Sign-Up section for more information. </p>
+<p>MuSpace allows a new user to log in by simply signing in to their Google account to create a seamless login experience. If a user does not have a pre-existing Google account, they may create a MuSpace account by using any ordinary email address and password, as detailed below in the signup section. </p>
 
 
 <h1>Sign-Up</h1>

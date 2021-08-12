@@ -1,5 +1,7 @@
 <h1>Overview</h1>	
-<h3>1.1 Purpose <p align="right">3</p> </h3>	
+<h3 align="left">1.1 Purpose   <span style="float:right;">
+        3
+    </span></h3>	
 <p>2. Definitions</p>	<p>3</p>
 <p>3. Getting started / Registration</p>	<p>3</p>
 <p>Login</p>	<p>4</p>

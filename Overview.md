@@ -1,5 +1,5 @@
 <h1>Overview</h1>	
-<h3 align="left">1.1 Purpose   <span align="left" >
+<h3 align="left">1.1 Purpose   <span style:{align="left"} >
         3
     </span></h3>	
 <p>2. Definitions</p>	<p>3</p>

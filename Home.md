@@ -1,5 +1,5 @@
 <h1 align="center">
-    <a href="./"><img id="header-logo" src="./logo.svg" width="250" alt="MuSpace logo"/></a>
+    <a href="./"><img id="header-logo" src="https://github.com/SherRao/MuSpace/tree/main/docs/design/logo.svg" width="250" alt="MuSpace logo"/></a>
 </h1>
 <h1 align="center">User Manual</h1>
 <p align="center">

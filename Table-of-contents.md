@@ -12,7 +12,7 @@
 <h3>Navigation (1)</p>	<p>6</p>
 <h3>Stats (2)</h3>	<p>6</p>
 <h3>Profile (3)</h3>	<p>6</p>
-<h3>Settings (4)</h3>	<p>7</p>
+<h3>Settings (4)</h3>	<p>6</p>
 <h3>Notifications Put Pictures</h3>	7
 <h3>Search Bar Put Pictures</h3>	<p>7</p>
 <h3>Home Page</h3>	<p>7</p>

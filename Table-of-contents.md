@@ -1,4 +1,4 @@
-<h1>Overview</h1>
+<!-- <h1>Overview</h1>
 <div>	
 <h3 align="left">1.1 Purpose
 </h3>	
@@ -28,4 +28,4 @@
 <h3>Messages Page</h3>	<p>12</p>
 <h3>Chat window (1)</h3>	<p>12</p>
 <h3>Friends pane (2)</h3>	<p>12</p>
-<h3>Settings Page</h3>	<p>13</p>
+<h3>Settings Page</h3>	<p>13</p> -->

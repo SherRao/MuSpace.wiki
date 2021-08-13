@@ -1,9 +1,11 @@
 <h1>Messages Page</h1>
+<a href="#"><img src="./images/message.png" alt="Message Page" ></a>
+
 <ul>
 
 <li>
 
-<h2>Chat window (1)
+<h2><b>Chat window (1)</b>
  </h2>
 <p> Allows a user to view messages that have been sent or received. 
 </p>
@@ -12,7 +14,7 @@
 
 <li>
 
-<h2> Friends pane (2)
+<h2> <b>Friends pane (2)</b>
 </h2>
 <p>This displays a list of friends a user is able to message.
  </p>

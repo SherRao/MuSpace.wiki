@@ -1,7 +1,7 @@
-<h1 align="center">
-    <a href="./"><img id="header-logo" src="https://github.com/SherRao/MuSpace/tree/main/docs/design/logo.svg" width="250" alt="MuSpace logo"/></a>
-</h1>
 <h1 align="center">User Manual</h1>
+<h1 align="center">
+    <a href="https://sherrao.github.io/MuSpace/"><img id="header-logo" src="./images/logo.png" width="250" alt="MuSpace logo"/></a>
+</h1>
 <p align="center">
     <b>Prepared For:</b> Users and Administrators of MuSpace<br>
     <b>Date:</b> 2021/07/29<br>
